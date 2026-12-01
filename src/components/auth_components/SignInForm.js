@@ -255,9 +255,13 @@ export default function SignInPage() {
       {/* Sign Up Link */}
       <p className="mt-7 text-center text-sm text-neutral-500">
         Don&apos;t have an account?
-        <a href="#" className="font-semibold text-red-700 hover:underline">
-          Sign Up
-        </a>
+        <button
+          type="button"
+          onClick={() => setShowSignUp(!showSignUp)}
+          className="font-semibold text-red-700 hover:underline"
+        >
+          {showSignUp ? "Sign In" : "Sign Up"}
+        </button>
       </p>
     </div>
   );
